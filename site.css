@@ -70,6 +70,8 @@ h1 em { font-style: normal; color: var(--accent); }
 .secondary { background: var(--panel-raised); border-color: var(--border); }
 .platforms { margin-top: 15px; font-size: .82rem; color: var(--muted); }
 .platforms span { margin-inline: .24rem; color: var(--accent); }
+.platforms a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.requirements { margin-top: 5px; font-size: .82rem; color: var(--muted); }
 .app-preview { position: relative; border: 1px solid #3b3e57; border-radius: 13px; overflow: hidden; background: var(--panel); box-shadow: 0 0 75px #4546ec37, 0 22px 48px #0009; }
 .app-preview img { display: block; width: 100%; height: auto; }
 
