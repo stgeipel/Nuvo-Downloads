@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <title>Nuvo</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#121640"/><stop offset="1" stop-color="#060f34"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="0" y1="128" x2="128" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4546EC"/><stop offset="1" stop-color="#A6B6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="url(#bg)"/>
+  <path d="M42 96 V62 a22 22 0 0 1 44 0 V96" fill="none" stroke="url(#arc)" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="42" cy="96" r="6" fill="#ffffff"/>
+  <circle cx="86" cy="96" r="6" fill="#ffffff"/>
+</svg>

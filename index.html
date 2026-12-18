@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nuvo ist ein Desktop-Client für Git. Sieh Branches, Historie und Änderungen auf einen Blick.">
+  <meta name="theme-color" content="#0a0b0f">
+  <title>Nuvo – Git-Client für den Desktop</title>
+  <link rel="icon" href="nuvo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./"><img src="nuvo.svg" alt="" width="34" height="34">Nuvo</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#neuigkeiten">Neuigkeiten</a>
+        <a href="https://github.com/stgeipel/Nuvo-Downloads/releases">Downloads <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Git-Client für den Desktop</p>
+        <h1 id="headline">Dein Git-Verlauf.<br><em>Auf einen Blick.</em></h1>
+        <p class="lede">Verfolge Branches im Commit-Graph, prüfe Diffs und wähle genau die Zeilen aus, die in deinen nächsten Commit gehören.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/stgeipel/Nuvo-Downloads/releases">Zu den Downloads <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#v0.6.1">Neu in v0.6.1</a>
+        </div>
+        <p class="platforms">Windows x64 <span>·</span> macOS auf Apple Silicon <span>·</span> Linux x64</p>
+      </div>
+      <figure class="app-preview">
+        <img src="nuvo-desktop.jpg" alt="Nuvo im dunklen Design mit verzweigtem Commit-Graph, Dateiliste und Diff" width="1200" height="733" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="features shell" aria-label="Funktionen">
+      <div><h2>Historie im Blick</h2><p>Branches, Tags und Merges als interaktiver Graph.</p></div>
+      <div><h2>Gezielt committen</h2><p>Diffs nebeneinander lesen und einzelne Zeilen stagen.</p></div>
+      <div><h2>Änderungen zusammenführen</h2><p>Merge und Rebase vorab prüfen und Konflikte in Nuvo lösen.</p></div>
+    </section>
+    <section id="neuigkeiten" class="news shell" aria-labelledby="news-title">
+      <div class="news-heading">
+        <div><p class="eyebrow"><span aria-hidden="true"></span> Versionsverlauf</p><h2 id="news-title">Neuigkeiten</h2></div>
+        <a class="text-link" href="https://github.com/stgeipel/Nuvo-Downloads/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="news-layout">
+        <nav class="archive" aria-label="Zu einer Version springen"><a href="#v0.6.1">v0.6.1</a>
+<a href="#v0.6">v0.6</a>
+<a href="#v0.5.2">v0.5.2</a>
+<a href="#v0.5.1">v0.5.1</a>
+<a href="#v0.5">v0.5</a>
+<a href="#v0.4.2">v0.4.2</a>
+<a href="#v0.4.1">v0.4.1</a>
+<a href="#v0.4">v0.4</a>
+<a href="#v0.3">v0.3</a>
+<a href="#v0.2">v0.2</a>
+<a href="#v0.1">v0.1</a></nav>
+        <div class="releases"><article class="release" id="v0.6.1">
+  <p class="version">v0.6.1</p>
+  <div class="release-body">
+    <h3>Neuigkeiten, sicherere Merges und lesbare Dialoge</h3>
+    <p>Diese Seite ist neu: Nach jedem Update zeigt Nuvo, was sich geändert hat, und das Funkeln in der Titelleiste bringt dich jederzeit hierher zurück. Außerdem bündelt v0.6.1 die Verbesserungen aus unserer Qualitätsprüfung.</p>
+    <ul class="highlights"><li><strong>Neuigkeiten</strong><span>Alle Versionen auf einer Seite, die neueste oben, mit Bildern. Sie öffnet sich einmal nach jedem Update.</span></li>
+<li><strong>Sicherere Merges</strong><span>Merge und Rebase führen genau aus, was die Vorschau gezeigt hat. Hat sich der Branch inzwischen geändert, prüft Nuvo neu.</span></li>
+<li><strong>Konflikte im Griff</strong><span>Entwürfe bleiben beim Dateiwechsel erhalten, Änderungen von außen werden nie überschrieben und lange Konfliktlisten scrollen.</span></li>
+<li><strong>Große Commits öffnen schnell</strong><span>Nuvo zeigt zuerst die Dateiliste und lädt die Zeilen einer Datei erst beim Öffnen.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.6">
+  <p class="version">v0.6</p>
+  <div class="release-body">
+    <h3>GitHub und Azure DevOps verbinden</h3>
+    <p>Die Einstellungen öffnen sich jetzt in einem eigenen Tab. Dort verbindest du deine Konten und durchsuchst deine Repositories direkt im Klon-Dialog.</p>
+    <ul class="highlights"><li><strong>GitHub-Anmeldung</strong><span>Einen kurzen Code auf github.com bestätigen. Kein Passwort läuft über Nuvo.</span></li>
+<li><strong>Azure DevOps</strong><span>Nutzt deine vorhandene Git-Anmeldung oder ein persönliches Zugriffstoken.</span></li>
+<li><strong>Aus dem Konto klonen</strong><span>Repositories im Klon-Dialog durchsuchen und per Klick übernehmen.</span></li>
+<li><strong>Einstellungen als Tab</strong><span>Allgemein, Darstellung und Konten nebeneinander. Die Diff-Schrift startet jetzt mit Größe 12.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.5.2">
+  <p class="version">v0.5.2</p>
+  <div class="release-body">
+    <h3>Aktuell bleiben mit dem Standardbranch</h3>
+    <p>Nuvo kennt deinen Standardbranch und holt ihn leise im Hintergrund. Zieht er davon, siehst du es sofort.</p>
+    <ul class="highlights"><li><strong>Fetch im Hintergrund</strong><span>Alle 5, 10 oder 30 Minuten, ohne Anmeldefenster.</span></li>
+<li><strong>Mit einem Klick aktualisieren</strong><span>Aktualisieren öffnet den Merge-Dialog mit dem Standardbranch als Quelle.</span></li>
+<li><strong>Dein Standardbranch</strong><span>Wird automatisch erkannt und lässt sich je Repository festlegen.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.5.1">
+  <p class="version">v0.5.1</p>
+  <div class="release-body">
+    <h3>Interaktives Rebase</h3>
+    <p>Räum deinen Verlauf auf, bevor du ihn teilst: Commits in einer Liste umsortieren, umformulieren, zusammenfassen oder verwerfen und das Ergebnis vorher sehen.</p>
+    <ul class="highlights"><li><strong>Ziehen und ablegen</strong><span>Die Reihenfolge über den Griff oder die Pfeile ändern.</span></li>
+<li><strong>Umformulieren und zusammenfassen</strong><span>Commit-Nachrichten direkt in der Liste bearbeiten.</span></li>
+<li><strong>Gepushte Commits markiert</strong><span>Nuvo warnt, bevor bereits veröffentlichte Commits umgeschrieben werden.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.5">
+  <p class="version">v0.5</p>
+  <div class="release-body">
+    <h3>Mergen, rebasen und Konflikte lösen</h3>
+    <p>Bevor etwas passiert, zeigt Nuvo, welche Commits kommen und ob Konflikte drohen. Tritt einer auf, löst du ihn in einem eigenen Editor.</p>
+    <ul class="highlights"><li><strong>Erst die Vorschau</strong><span>Merge, Rebase oder Vorspulen, mit den betroffenen Commits und erwarteten Konflikten.</span></li>
+<li><strong>Konflikt-Editor</strong><span>Je Block eine Seite übernehmen oder das Ergebnis selbst schreiben.</span></li>
+<li><strong>Fortsetzen oder abbrechen</strong><span>Laufende Vorgänge werden erkannt, auch wenn sie woanders gestartet wurden.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.4.2">
+  <p class="version">v0.4.2</p>
+  <div class="release-body">
+    <h3>Graph und Diff gleichzeitig</h3>
+    <p>Eine geöffnete Datei verdeckt den Graphen nicht mehr: Er bleibt oben, darunter erscheint der Diff. Außerdem hat Nuvo seinen neuen Namen und sein Logo bekommen.</p>
+    <ul class="highlights"><li><strong>Geteilte Ansicht</strong><span>Die Trennlinie ziehen. Nuvo merkt sich die Höhe.</span></li>
+<li><strong>Verstellbare Spalten</strong><span>Spaltenbreiten im Tabellenkopf ändern. Ein Doppelklick setzt sie zurück.</span></li>
+<li><strong>Hallo, Nuvo</strong><span>Neuer Name, neues Logo, dieselbe App.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.4.1">
+  <p class="version">v0.4.1</p>
+  <div class="release-body">
+    <h3>Lange Nachrichten, viele Dateien</h3>
+    <p>Die Commit-Details kommen jetzt mit langen Beschreibungen und vielen Dateien zurecht: Nachricht und Dateiliste scrollen getrennt.</p>
+    <ul class="highlights"><li><strong>Nachrichtenhöhe anpassen</strong><span>Am Griff ziehen, Doppelklick setzt zurück.</span></li>
+<li><strong>Dateien links öffnen</strong><span>Rechts Dateien wechseln und mit × oder Esc zurückkehren.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.4">
+  <p class="version">v0.4</p>
+  <div class="release-body">
+    <h3>Änderungen lesen, auswählen und committen</h3>
+    <p>Diffs inline oder nebeneinander mit Syntaxhervorhebung, Staging einzelner Zeilen und neue Farbschemata.</p>
+    <ul class="highlights"><li><strong>Einzelne Zeilen stagen</strong><span>Nur einen Teil einer Datei committen. Der Rest bleibt im Arbeitsverzeichnis.</span></li>
+<li><strong>Im Diff suchen</strong><span>Vollansicht, Suche, Sprünge und Leerraumfilter.</span></li>
+<li><strong>Neue Designs</strong><span>Schiefer, Petrol, Kupfer und Sakura ergänzen Dunkel und Hell.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.3">
+  <p class="version">v0.3</p>
+  <div class="release-body">
+    <h3>Branches, Tags und Stashes</h3>
+    <p>Alles rund um deine Branches in der Seitenleiste: umbenennen, löschen, taggen und stashen, immer mit Sicherheitsabfrage.</p>
+    <ul class="highlights"><li><strong>Branches</strong><span>Umbenennen, löschen mit Warnung bei nicht zusammengeführten Commits und den Upstream wählen.</span></li>
+<li><strong>Tags</strong><span>Einfache oder annotierte Tags anlegen, hinspringen und einzeln pushen.</span></li>
+<li><strong>Stashes</strong><span>Stashes benennen, ansehen und einen Branch daraus anlegen.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.2">
+  <p class="version">v0.2</p>
+  <div class="release-body">
+    <h3>Ein Zuhause für deine Repositories</h3>
+    <p>Die Startseite sammelt alle lokalen Projekte mit Favoriten, Gruppen und einer Vorschau ihres Verlaufs.</p>
+    <ul class="highlights"><li><strong>Startseite</strong><span>Suche, Favoriten, Gruppen und zuletzt geöffnete Projekte.</span></li>
+<li><strong>Öffnen, klonen, anlegen</strong><span>Ein Projekt starten, egal wo du gerade bist.</span></li>
+<li><strong>Windows, macOS, Linux</strong><span>Builds für alle drei Systeme.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.1">
+  <p class="version">v0.1</p>
+  <div class="release-body">
+    <h3>Wie alles begann</h3>
+    <p>Ein schneller Git-Client mit Commit-Graph, Staging, Commits und den alltäglichen Befehlen, auf Englisch und Deutsch.</p>
+    <ul class="highlights"><li><strong>Commit-Graph</strong><span>Branches und Merges in klaren Spuren. Änderungen von außen werden automatisch erkannt.</span></li>
+<li><strong>Fetch, Pull, Push</strong><span>Dazu Stash und Pop, mit deiner vorhandenen Git-Anmeldung.</span></li>
+<li><strong>Englisch und Deutsch</strong><span>Die Sprache jederzeit in den Einstellungen wechseln.</span></li></ul>
+  </div>
+</article></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer shell">
+    <a class="brand" href="./"><img src="nuvo.svg" alt="" width="28" height="28">Nuvo</a>
+    <a href="font-license.txt">Schriftlizenzen</a>
+  </footer>
+</body>
+</html>

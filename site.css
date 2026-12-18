@@ -1,0 +1,115 @@
+@font-face {
+  font-family: Atlassian;
+  src: url("atlassian-sans.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Atlassian;
+  src: url("atlassian-sans-semibold.ttf") format("truetype");
+  font-weight: 600 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0a0b0f;
+  --panel: #111218;
+  --panel-raised: #171920;
+  --border: #282b38;
+  --text: #e8e9ee;
+  --muted: #a3a8b8;
+  --accent: #a3a5ff;
+  --primary: #4546ec;
+  font: 16px/1.6 Atlassian, system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+.shell { width: min(1184px, calc(100% - 64px)); margin-inline: auto; }
+.skip { position: absolute; z-index: 3; top: 0; left: 1rem; padding: 10px 16px; background: var(--panel); transform: translateY(-110%); }
+.skip:focus { transform: none; }
+
+.topbar { background: #0d0e13; border-bottom: 1px solid var(--border); }
+.topbar-inner, .footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.topbar-inner { min-height: 70px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 600; }
+.topbar nav { display: flex; gap: clamp(16px, 3vw, 36px); color: var(--muted); font-size: 14px; }
+.topbar nav span, .text-link span, .button span { margin-left: .25em; }
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(24px, 5vw, 76px);
+  align-items: center;
+  min-height: 525px;
+  padding-block: 74px;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--accent);
+  font: 600 .75rem/1.45 Atlassian, system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+.eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: #8889ff; box-shadow: 0 0 12px #4546ec; }
+h1 { margin-top: 20px; font-size: clamp(2.6rem, 5vw, 4.12rem); line-height: 1.02; letter-spacing: -.062em; }
+h1 em { font-style: normal; color: var(--accent); }
+.lede { margin-top: 24px; max-width: 39ch; color: var(--muted); font-size: 1.07rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 29px; }
+.button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 15px; border: 1px solid transparent; border-radius: 8px; font-size: .9rem; font-weight: 600; }
+.primary { background: var(--primary); color: #fff; }
+.primary:hover { background: #5051f4; color: #fff; }
+.secondary { background: var(--panel-raised); border-color: var(--border); }
+.platforms { margin-top: 15px; font-size: .82rem; color: var(--muted); }
+.platforms span { margin-inline: .24rem; color: var(--accent); }
+.app-preview { position: relative; border: 1px solid #3b3e57; border-radius: 13px; overflow: hidden; background: var(--panel); box-shadow: 0 0 75px #4546ec37, 0 22px 48px #0009; }
+.app-preview img { display: block; width: 100%; height: auto; }
+
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding-block: 24px; border-block: 1px solid var(--border); }
+.features h2 { font-size: 1rem; line-height: 1.35; }
+.features p { color: var(--muted); font-size: .9rem; margin-top: 4px; }
+
+.news { padding-block: 66px 84px; scroll-margin-top: 16px; }
+.news-heading { display: flex; align-items: end; justify-content: space-between; gap: 12px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+.news-heading h2 { margin-top: 6px; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -.04em; }
+.text-link { font-size: .9rem; color: var(--accent); }
+.news-layout { display: grid; grid-template-columns: 134px minmax(0, 1fr); gap: 28px; margin-top: 28px; }
+.archive { position: sticky; top: 20px; align-self: start; display: flex; flex-direction: column; gap: 4px; }
+.archive a { padding: 7px 12px; border: 1px solid transparent; border-radius: 7px; color: var(--muted); font-size: .86rem; font-variant-numeric: tabular-nums; }
+.archive a:first-child, .archive a:hover { background: var(--panel-raised); border-color: var(--border); color: var(--accent); }
+.release { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 15px; padding: clamp(18px, 3vw, 32px); margin-bottom: 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); scroll-margin-top: 16px; }
+.release:first-child, .release:target { border-color: #494a91; }
+.version { justify-self: start; align-self: start; border: 1px solid #40427a; border-radius: 6px; padding: 2px 8px; color: var(--accent); background: #191b35; font: .82rem/1.6 ui-monospace, monospace; }
+.release h3 { font-size: clamp(1.2rem, 2.4vw, 1.65rem); line-height: 1.25; letter-spacing: -.025em; }
+.release-body > p { margin-top: .55rem; color: var(--muted); }
+.highlights { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 22px; padding: 15px 0 0; margin: 18px 0 0; border-top: 1px solid var(--border); }
+.highlights strong, .highlights span { display: block; }
+.highlights strong { font-weight: 600; font-size: .94rem; }
+.highlights span { color: var(--muted); font-size: .88rem; }
+.footer { min-height: 82px; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
+
+@media (max-width: 880px) {
+  .hero { grid-template-columns: 1fr; gap: 35px; min-height: 0; padding-block: 52px 44px; }
+  .app-preview { max-width: 650px; }
+}
+
+@media (max-width: 620px) {
+  .shell { width: calc(100% - 32px); }
+  .topbar-inner { min-height: 62px; }
+  .topbar nav { gap: 12px; font-size: .78rem; }
+  .features, .news-layout, .release, .highlights { grid-template-columns: 1fr; }
+  .features { gap: 18px; }
+  .news { padding-block: 48px; }
+  .news-layout { gap: 16px; }
+  .archive { position: static; flex-direction: row; flex-wrap: wrap; }
+  .archive a { padding: 4px 8px; }
+  .release { gap: 10px; }
+}
