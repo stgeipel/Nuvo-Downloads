@@ -28,7 +28,7 @@
         <p class="lede">Verfolge Branches im Commit-Graph, prüfe Diffs und wähle genau die Zeilen aus, die in deinen nächsten Commit gehören.</p>
         <div class="hero-actions">
           <a class="button primary" href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/nuvo.exe">Für Windows herunterladen</a>
-          <a class="button secondary" href="#v0.6.2">Neu in v0.6.2</a>
+          <a class="button secondary" href="#v0.7">Neu in v0.7</a>
         </div>
         <p class="platforms"><a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/nuvo-linux-x64.tar.gz">Linux x64 herunterladen</a> <span>·</span> <a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/nuvo-macos-arm64.tar.gz">macOS (Apple Silicon) herunterladen</a></p>
         <p class="requirements">Git muss im PATH verfügbar sein.</p>
@@ -48,7 +48,9 @@
         <a class="text-link" href="https://github.com/stgeipel/Nuvo-Downloads/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
       </div>
       <div class="news-layout">
-        <nav class="archive" aria-label="Zu einer Version springen"><a href="#v0.6.2">v0.6.2</a>
+        <nav class="archive" aria-label="Zu einer Version springen"><a href="#v0.7">v0.7</a>
+<a href="#v0.6.4">v0.6.4</a>
+<a href="#v0.6.2">v0.6.2</a>
 <a href="#v0.6.1">v0.6.1</a>
 <a href="#v0.6">v0.6</a>
 <a href="#v0.5.2">v0.5.2</a>
@@ -60,7 +62,29 @@
 <a href="#v0.3">v0.3</a>
 <a href="#v0.2">v0.2</a>
 <a href="#v0.1">v0.1</a></nav>
-        <div class="releases"><article class="release" id="v0.6.2">
+        <div class="releases"><article class="release" id="v0.7">
+  <p class="version">v0.7</p>
+  <div class="release-body">
+    <h3>Installer und automatische Updates</h3>
+    <p>Nuvo gibt es jetzt mit einem Installer für Windows, und es hält sich selbst aktuell. Einmal mit Nuvo-Setup.exe einrichten, danach reicht für jede neue Version ein Klick in Nuvo.</p>
+    <ul class="highlights"><li><strong>Installation ohne Adminrechte</strong><span>Nuvo-Setup.exe installiert Nuvo nur für dich, mit Eintrag im Startmenü und Deinstallation unter Apps.</span></li>
+<li><strong>Updates in der App</strong><span>Nuvo sucht alle paar Stunden nach neuen Versionen. Geladen wird erst nach deinem Klick, danach startet es von selbst neu.</span></li>
+<li><strong>Geprüfter Download</strong><span>Jedes Update wird vor dem Start mit der veröffentlichten Prüfsumme verglichen. Keine Sicherheitsabfrage beim Update.</span></li>
+<li><strong>Alles bleibt erhalten</strong><span>Tabs, Bibliothek, Einstellungen und Konten bleiben. Die automatische Prüfung lässt sich in den Einstellungen abschalten.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.6.4">
+  <p class="version">v0.6.4</p>
+  <div class="release-body">
+    <h3>Signierte Commits</h3>
+    <p>Nuvo zeigt jetzt, welche Commits signiert sind, und prüft die Signatur des gewählten Commits. Das Signieren mit SSH oder GPG richtest du mit wenigen Klicks auf der neuen Einstellungsseite ein.</p>
+    <ul class="highlights"><li><strong>Siegel und Prüfung</strong><span>Signierte Commits tragen im Graphen ein Siegel. Beim Auswählen prüft Nuvo im Hintergrund: verifiziert, unbekannter Schlüssel, abgelaufen oder ungültig.</span></li>
+<li><strong>Einstellungen › Signieren</strong><span>SSH oder GPG wählen, einen Schlüssel aus Agent, ~/.ssh oder GPG übernehmen, global oder für ein Repository. Eine Testsignatur prüft alles.</span></li>
+<li><strong>Pro Commit</strong><span>Das Commit-Formular zeigt den verwendeten Schlüssel. Ein Schalter signiert nur den nächsten Commit oder lässt ihn aus.</span></li>
+<li><strong>Kein Hängen</strong><span>Antworten Agent oder Passphrase-Abfrage nicht, bricht Nuvo nach einem Zeitlimit ab und erklärt die Ursache. Es entsteht kein Commit.</span></li></ul>
+  </div>
+</article>
+<article class="release" id="v0.6.2">
   <p class="version">v0.6.2</p>
   <div class="release-body">
     <h3>Konflikte Zeile für Zeile lösen</h3>
