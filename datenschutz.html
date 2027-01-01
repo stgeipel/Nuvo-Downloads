@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Datenschutz für die Nuvo-Website, Downloads und App.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#0a0b0f" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f3f4fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151821" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <title>Datenschutz – Nuvo</title>
   <link rel="icon" href="nuvo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
@@ -16,10 +16,21 @@
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="brand" href="index.html"><img src="nuvo.svg" alt="" width="34" height="34">Nuvo</a>
-      <nav aria-label="Hauptnavigation">
-        <a href="index.html#neuigkeiten">Neuigkeiten</a>
-        <a href="index.html#downloads">Downloads</a>
+      <nav class="menu-wide" aria-label="Hauptnavigation">
+<a href="index.html#funktionen">Funktionen</a>
+<a href="news.html">Neuigkeiten</a>
+<a href="https://github.com/stgeipel/Nuvo-Downloads">GitHub <span aria-hidden="true">↗</span></a>
+<a class="button primary" href="downloads.html">Download</a>
       </nav>
+      <details class="menu-small">
+        <summary aria-label="Menü"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+        <nav aria-label="Menü">
+<a href="index.html#funktionen">Funktionen</a>
+<a href="news.html">Neuigkeiten</a>
+<a href="https://github.com/stgeipel/Nuvo-Downloads">GitHub <span aria-hidden="true">↗</span></a>
+<a class="button primary" href="downloads.html">Download</a>
+        </nav>
+      </details>
     </div>
   </header>
   <main id="main" tabindex="-1">
@@ -45,12 +56,16 @@
   <section class="legal-card">
     <h2>Datenverarbeitung in Nuvo</h2>
     <h3>Update-Prüfung ab v0.7</h3>
-    <p>Bei aktiver automatischer Prüfung fragt Nuvo kurz nach dem Start bei der öffentlichen GitHub-API für <code>stgeipel/Nuvo-Downloads</code> nach der neuesten stabilen Version. Solange Nuvo läuft und kein Update anzeigt, wiederholt es die Abfrage im Abstand von sechs Stunden. Das geschieht ohne Anmeldung und ohne individuelle Kennung. GitHub erhält dabei die IP-Adresse und den User-Agent mit der Nuvo-Version. Nach deiner Bestätigung lädt eine installierte Windows-Kopie den Installer und die Prüfsummendatei von GitHub Releases.</p>
+    <p>Bei aktiver automatischer Prüfung fragt Nuvo kurz nach dem Start bei der öffentlichen GitHub-API für <code>stgeipel/Nuvo-Downloads</code> nach der neuesten stabilen Version. Solange Nuvo läuft und kein Update anzeigt, wiederholt es die Abfrage stündlich, nach einem Fehler nach 15 Minuten. Das geschieht ohne Anmeldung und ohne individuelle Kennung. GitHub erhält dabei die IP-Adresse und den User-Agent mit der Nuvo-Version. Nach deiner Bestätigung lädt eine installierte Windows-Kopie den Installer und die Prüfsummendatei von GitHub Releases.</p>
     <p>Die automatische Prüfung lässt sich unter <strong>Einstellungen → Allgemein → Updates → Automatisch prüfen</strong> ausschalten. Der Herausgeber stellt die Update-Prüfung bereit, damit Nutzer neue Versionen erkennen können. Rechtsgrundlage für diese Bereitstellung ist Art. 6 Abs. 1 lit. f DSGVO.</p>
     <h3>Optionale Konten</h3>
     <p>Wenn du GitHub oder Azure DevOps verbindest, kommuniziert Nuvo direkt mit dem gewählten Dienst. Gespeicherte Zugangstokens liegen im sicheren Speicher des Betriebssystems und werden für die Anmeldung beim jeweiligen Dienst verwendet. Zugangsdaten aus dem Git Credential Manager werden bei Bedarf abgefragt. Der Herausgeber erhält keine Tokens.</p>
     <h3>Git-Verbindungen und lokale Daten</h3>
-    <p>Fetch, Pull, Push und der Hintergrund-Fetch verwenden Git und die von dir eingerichteten Remotes. Du bestimmst diese Ziele in deiner Git-Konfiguration. Einstellungen werden lokal gespeichert. Nuvo sendet keine Telemetrie, Absturzberichte oder Nutzungsdaten an den Herausgeber.</p>
+    <p>Fetch, Pull, Push und der Hintergrund-Fetch verwenden Git und die von dir eingerichteten Remotes. Du bestimmst diese Ziele in deiner Git-Konfiguration. Einstellungen werden lokal gespeichert. Nuvo sendet keine Telemetrie und keine Nutzungsdaten an den Herausgeber.</p>
+    <p>Ab v0.14.4 speichert Nuvo nach einem Absturz einen Bericht als Textdatei auf deinem Gerät. Er enthält die Nuvo-Version, Betriebssystem, Grafikkarte und Treiber, Zeitpunkt, die Namen der letzten Programmschritte und den Fehlertext. Die letzten fünf Berichte bleiben erhalten, du kannst sie ansehen und löschen. Der Herausgeber erhält einen Bericht nur, wenn du ihn selbst weitergibst.</p>
+    <h3>Absturzbericht senden ab v0.14.5</h3>
+    <p>Nur wenn du auf <strong>Bericht senden</strong> klickst, überträgt Nuvo den angezeigten Bericht und deine freiwillige Notiz an den Herausgeber. Der Bericht enthält die oben genannten Angaben, der Fehlertext kann Dateinamen enthalten. Name, Konten und eine dauerhafte Kennung gehören nicht dazu. Zur Zuordnung dient eine Nummer, die nur für diesen einen Bericht gilt.</p>
+    <p>Empfänger ist der Dienst Sentry (Functional Software, Inc., USA) als Auftragsverarbeiter, gespeichert wird in dessen Region in der EU. Bei der Übertragung wird technisch bedingt deine IP-Adresse verarbeitet, sie wird nicht mit dem Bericht gespeichert. Zweck ist die Behebung von Fehlern. Rechtsgrundlage ist deine Einwilligung durch den Klick nach Art. 6 Abs. 1 lit. a DSGVO. Mit der Berichtsnummer kannst du die Löschung verlangen.</p>
   </section>
   <section class="legal-card">
     <h2>Deine Rechte</h2>
@@ -66,7 +81,7 @@
       <a href="datenschutz.html">Datenschutz</a>
       <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
       <a href="lizenzen.html">Open-Source-Lizenzen</a>
-      <a href="https://github.com/stgeipel/Nuvo-Downloads/releases">Release-Liste</a>
+      <a href="downloads.html">Downloads</a>
     </nav>
   </footer>
 </body>
