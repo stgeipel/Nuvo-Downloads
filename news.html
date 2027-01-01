@@ -10,6 +10,10 @@
   <title>Neuigkeiten – Nuvo</title>
   <link rel="icon" href="nuvo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
+  <link rel="alternate" hreflang="de" href="https://stgeipel.github.io/Nuvo-Downloads/news.html">
+  <link rel="alternate" hreflang="en" href="https://stgeipel.github.io/Nuvo-Downloads/en/news.html">
+  <link rel="alternate" hreflang="x-default" href="https://stgeipel.github.io/Nuvo-Downloads/en/news.html">
+  <script src="sprache.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -20,6 +24,7 @@
 <a href="index.html#funktionen">Funktionen</a>
 <a href="news.html" aria-current="page">Neuigkeiten</a>
 <a href="https://github.com/stgeipel/Nuvo-Downloads">GitHub <span aria-hidden="true">↗</span></a>
+<a class="language" href="en/news.html" lang="en" hreflang="en">English</a>
 <a class="button primary" href="downloads.html">Download</a>
       </nav>
       <details class="menu-small">
@@ -28,6 +33,7 @@
 <a href="index.html#funktionen">Funktionen</a>
 <a href="news.html" aria-current="page">Neuigkeiten</a>
 <a href="https://github.com/stgeipel/Nuvo-Downloads">GitHub <span aria-hidden="true">↗</span></a>
+<a class="language" href="en/news.html" lang="en" hreflang="en">English</a>
 <a class="button primary" href="downloads.html">Download</a>
         </nav>
       </details>
@@ -42,6 +48,7 @@
       <div class="news-layout">
         <nav class="archive" aria-label="Zu einer Version springen">
           <p>Versionen</p>
+<a href="#v0.16">v0.16</a>
 <a href="#v0.15">v0.15</a>
 <a href="#v0.14.6">v0.14.6</a>
 <a href="#v0.14.5">v0.14.5</a>
@@ -82,6 +89,15 @@
 <a href="#v0.1">v0.1</a>
         </nav>
         <div class="releases">
+<article class="release" id="v0.16">
+  <p class="version">v0.16</p>
+  <h2>Branch wechseln, Arbeit bleibt liegen</h2>
+  <p>Wechsle jederzeit den Branch. Deine Änderungen und die angefangene Commit-Nachricht warten, bis du zurückkommst.</p>
+  <img class="shot" src="bilder/v0.16.jpg" alt="" width="1200" height="733" loading="lazy">
+  <ul class="highlights"><li><strong>Ein Klick, keine Rückfrage</strong><span>Beim Wechseln bleibt deine Arbeit beim alten Branch. Ein Pausenzeichen in der Seitenleiste und eine gelbe Zeile im Graphen zeigen, wo sie liegt.</span></li>
+<li><strong>Weiter, wo du aufgehört hast</strong><span>Zurück auf dem Branch sind Dateien, gestagte Änderungen und Nachricht wieder da. Passt etwas nicht mehr, hilft der Konflikt-Editor.</span></li>
+<li><strong>Doch mitnehmen</strong><span>Mit einem Klick kommt die Arbeit in den neuen Branch. Ganz abschalten lässt sich das unter Einstellungen → Allgemein.</span></li></ul>
+</article>
 <article class="release" id="v0.15">
   <p class="version">v0.15</p>
   <h2>Befehlspalette</h2>
@@ -157,7 +173,7 @@
   <p class="version">v0.13</p>
   <h2>Jeden Commit finden</h2>
   <p>Die Suche umfasst jetzt den ganzen Verlauf eines Projekts, egal wie lang er ist. Auch der Graph hat kein Ende mehr.</p>
-  <img class="shot" src="bilder/v0.13.jpg" alt="" width="1200" height="733" loading="lazy">
+  
   <ul class="highlights"><li><strong>Den ganzen Verlauf durchsuchen</strong><span>Drücke Strg+F und gib Wörter aus der Nachricht, einen Namen oder den Anfang einer Commit-ID ein. Die Treffer erscheinen als Liste, während Nuvo weitersucht.</span></li>
 <li><strong>Gezielt eingrenzen</strong><span>Der Trichter im Suchfeld öffnet Filter für Autor, Zeitraum, Branch und Datei. Auch gelöschte Dateien werden gefunden.</span></li>
 <li><strong>Nachsehen und zurück</strong><span>Ein Klick auf einen Treffer zeigt seine Änderungen, ein Doppelklick zeigt ihn im Graphen. Mit Esc in der Liste kommst du an die vorherige Stelle zurück.</span></li>
@@ -432,6 +448,7 @@
   </main>
   <footer class="footer shell">
     <a class="brand" href="index.html"><img src="nuvo.svg" alt="" width="28" height="28">Nuvo</a>
+    <p class="made">Gebaut von <a href="https://github.com/stgeipel">stgeipel</a> mit ☕ und ein paar Merge-Konflikten</p>
     <nav aria-label="Rechtliches und Releases">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>

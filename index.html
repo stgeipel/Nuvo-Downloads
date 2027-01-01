@@ -10,6 +10,10 @@
   <title>Nuvo – Git-Client für den Desktop</title>
   <link rel="icon" href="nuvo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
+  <link rel="alternate" hreflang="de" href="https://stgeipel.github.io/Nuvo-Downloads/index.html">
+  <link rel="alternate" hreflang="en" href="https://stgeipel.github.io/Nuvo-Downloads/en/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://stgeipel.github.io/Nuvo-Downloads/en/index.html">
+  <script src="sprache.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -20,6 +24,7 @@
 <a href="index.html#funktionen">Funktionen</a>
 <a href="news.html">Neuigkeiten</a>
 <a href="https://github.com/stgeipel/Nuvo-Downloads">GitHub <span aria-hidden="true">↗</span></a>
+<a class="language" href="en/index.html" lang="en" hreflang="en">English</a>
 <a class="button primary" href="downloads.html">Download</a>
       </nav>
       <details class="menu-small">
@@ -28,6 +33,7 @@
 <a href="index.html#funktionen">Funktionen</a>
 <a href="news.html">Neuigkeiten</a>
 <a href="https://github.com/stgeipel/Nuvo-Downloads">GitHub <span aria-hidden="true">↗</span></a>
+<a class="language" href="en/index.html" lang="en" hreflang="en">English</a>
 <a class="button primary" href="downloads.html">Download</a>
         </nav>
       </details>
@@ -76,6 +82,14 @@
           <ul class="points"><li>Merge, Rebase oder nur vorspulen</li><li>Interaktives Rebase ohne Texteditor</li></ul>
         </div>
         <img class="shot" src="bilder/merge.webp" alt="Dialog zum Zusammenführen: Quelle, Ziel, drei Vorgehensweisen und die Liste der neuen Commits" width="968" height="960" loading="lazy">
+      </article>
+      <article class="flow flip">
+        <div class="flow-copy">
+          <h3>Wechsle den Branch, lass die Arbeit liegen</h3>
+          <p>Mitten in der Arbeit schnell etwas anderes? Ein Klick auf den Branch genügt. Deine Änderungen und die angefangene Commit-Nachricht warten dort, bis du zurückkommst.</p>
+          <ul class="points"><li>Kein Stash, keine Rückfrage</li><li>Auch gestagte Änderungen kommen zurück</li></ul>
+        </div>
+        <img class="shot" src="bilder/parken.webp" alt="Nuvo auf dem Branch main ohne Änderungen: Eine gelbe Zeile im Graphen und eine Karte zeigen vier Dateien, die auf feature/offline-maps bereitliegen" width="1530" height="865" loading="lazy">
       </article>
     </section>
 
@@ -136,6 +150,12 @@
       </header>
       <div class="highlights-row">
 <article class="card highlight">
+  <img class="shot" src="bilder/v0.16.jpg" alt="" width="1200" height="733" loading="lazy">
+  <p class="version">v0.16</p>
+  <h3><a href="news.html#v0.16">Branch wechseln, Arbeit bleibt liegen</a></h3>
+  <p>Wechsle jederzeit den Branch. Deine Änderungen und die angefangene Commit-Nachricht warten, bis du zurückkommst.</p>
+</article>
+<article class="card highlight">
   <img class="shot" src="bilder/v0.15.jpg" alt="" width="1200" height="733" loading="lazy">
   <p class="version">v0.15</p>
   <h3><a href="news.html#v0.15">Befehlspalette</a></h3>
@@ -147,14 +167,9 @@
   <h3><a href="news.html#v0.14">Einmal herumführen lassen</a></h3>
   <p>Nuvo zeigt dir neue Funktionen jetzt direkt dort, wo sie sind. Außerdem lässt es sich besser mit der Tastatur und in größerer Darstellung bedienen.</p>
 </article>
-<article class="card highlight">
-  <img class="shot" src="bilder/v0.13.jpg" alt="" width="1200" height="733" loading="lazy">
-  <p class="version">v0.13</p>
-  <h3><a href="news.html#v0.13">Jeden Commit finden</a></h3>
-  <p>Die Suche umfasst jetzt den ganzen Verlauf eines Projekts, egal wie lang er ist. Auch der Graph hat kein Ende mehr.</p>
-</article>
       </div>
       <nav class="versions" aria-label="Alle Versionen">
+<a id="v0.16" href="news.html#v0.16">v0.16</a>
 <a id="v0.15" href="news.html#v0.15">v0.15</a>
 <a id="v0.14.6" href="news.html#v0.14.6">v0.14.6</a>
 <a id="v0.14.5" href="news.html#v0.14.5">v0.14.5</a>
@@ -198,28 +213,28 @@
 
     <section id="downloads" class="block shell ruled" aria-labelledby="downloads-title">
       <header class="block-heading split">
-        <div><h2 id="downloads-title">Nuvo herunterladen</h2><p>Version 0.15.0 vom 1. Januar 2027. Kostenlos für Windows, macOS und Linux.</p></div>
+        <div><h2 id="downloads-title">Nuvo herunterladen</h2><p>Version 0.16.0 vom 1. Januar 2027. Kostenlos für Windows, macOS und Linux.</p></div>
         <a class="text-link" href="downloads.html">Installation und Prüfsummen</a>
       </header>
 <div class="platform-grid">
 <article class="card platform">
   <h3><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z" fill="currentColor" stroke="none"/></svg>Windows</h3>
   <p>x64</p>
-  <p class="file">Nuvo-Setup.exe · 13,8 MB</p>
+  <p class="file">Nuvo-Setup.exe · 14,1 MB</p>
   <a class="button primary" href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/Nuvo-Setup.exe">Installer herunterladen</a>
-  <p class="more"><a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/nuvo.exe">Portable Version (.exe) · 34,4 MB</a><a href="downloads.html#windows">Installation unter Windows</a><a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
+  <p class="more"><a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/nuvo.exe">Portable Version (.exe) · 34,8 MB</a><a href="downloads.html#windows">Installation unter Windows</a><a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
 </article>
 <article class="card platform">
   <h3><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M12 17v4M8 21h8"/></svg>macOS</h3>
   <p>Apple Silicon</p>
-  <p class="file">nuvo-macos-arm64.dmg · 16,0 MB</p>
+  <p class="file">nuvo-macos-arm64.dmg · 16,3 MB</p>
   <a class="button primary" href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/nuvo-macos-arm64.dmg">Abbild herunterladen</a>
   <p class="more"><a href="downloads.html#macos">Installation unter macOS</a><a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
 </article>
 <article class="card platform">
   <h3><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Linux</h3>
   <p>x64</p>
-  <p class="file">nuvo-linux-x64.tar.gz · 19,0 MB</p>
+  <p class="file">nuvo-linux-x64.tar.gz · 19,4 MB</p>
   <a class="button primary" href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/nuvo-linux-x64.tar.gz">Archiv herunterladen</a>
   <p class="more"><a href="downloads.html#linux">Installation unter Linux</a><a href="https://github.com/stgeipel/Nuvo-Downloads/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
 </article>
@@ -230,6 +245,7 @@
   </main>
   <footer class="footer shell">
     <a class="brand" href="index.html"><img src="nuvo.svg" alt="" width="28" height="28">Nuvo</a>
+    <p class="made">Gebaut von <a href="https://github.com/stgeipel">stgeipel</a> mit ☕ und ein paar Merge-Konflikten</p>
     <nav aria-label="Rechtliches und Releases">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>

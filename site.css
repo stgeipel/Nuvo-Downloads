@@ -80,6 +80,7 @@ code { font: .9em/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; }
 .menu-small nav .button { justify-content: center; margin-top: 4px; }
 .footer { min-height: 84px; padding-block: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
 .footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.made a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 .footer nav a:hover { text-decoration: underline; }
 
 /* Schaltflächen und Links */
@@ -194,6 +195,7 @@ h1 em { color: var(--accent); font-style: normal; }
 .guides code { overflow-wrap: anywhere; }
 
 /* Rechtliche Seiten */
+.legal-heading .translation { font-size: .95rem; }
 .legal { max-width: 790px; padding-block: clamp(36px, 5vw, 68px); overflow-wrap: anywhere; }
 .legal-heading { margin-bottom: 24px; }
 .legal-heading h1 { font-size: clamp(1.9rem, 1.4rem + 2.2vw, 3rem); line-height: 1.12; letter-spacing: -.03em; }
